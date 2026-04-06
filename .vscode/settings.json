@@ -1,0 +1,12 @@
+{
+    "files.associations": {
+        "*.embeddedhtml": "html",
+        "sdl_main.h": "c",
+        "typeinfo": "c",
+        "stdbool.h": "c",
+        "conio.h": "c",
+        "stdio.h": "c",
+        "stdlib.h": "c",
+        "stdint.h": "c"
+    }
+}
